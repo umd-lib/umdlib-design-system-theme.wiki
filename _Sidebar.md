@@ -1,2 +1,2 @@
 [Home](https://github.com/umd-lib/umdlib-design-system-theme/wiki)
- - [Components]
+ - [Components](https://github.com/umd-lib/umdlib-design-system-theme/wiki/Components)
