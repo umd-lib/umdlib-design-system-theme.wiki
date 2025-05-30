@@ -1,0 +1,31 @@
+## Design file
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=1-100&t=k1N2DHInlddWno0m-1)
+
+## Intro
+
+This is the custom navigation component for the Libraries. It removes the additional sidebar button on the left side of the logo to avoid user confusion (gratuitous redundancy). The sidebar-style menu only appears on small screens (width < 1240px). This header navigation only supports two levels of menus to simplify the user experience and prevent complicated navigation. While the main navigation links serve as regular links, the utility navigation links are used as shortcuts to utilities.
+
+## Component Structure
+
+It consists of two navigation lists in the navigation component, including "Main Navigation" and "Utility Navigation."
+
+### Main Navigation
+
+Serves as the main navigation for the website. It should only include links within the website; functions should not be in this area.
+
+### Utility Navigation
+
+Serves as the sub-navigation to the main navigation. In addition to the sub-content, additional information should be placed here, such as system status, search, etc. There are two types of dropdowns that can be used here: the regular two-level link dropdown and the utility block content dropdown for further customization.
+
+When the navigation component is used in the sub-Libraries site, it should include a link back to the main website in the first position of the utility navigation.
+
+## Specifications
+
+### Breakpoints
+
+- 1240px: The breakpoint for the sidebar-style menu to appear on small screens. This custom breakpoint is designed for the main Libraries' website to avoid the responsive design issue.
+
+### Logo
+
+The height of the logo is limited to 64px, with no limitation on the width. It should maintain the same aspect ratio as the logo design.
+
