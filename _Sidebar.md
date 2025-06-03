@@ -1,5 +1,4 @@
-[[Home]]
----
-Component
- - [[Navigation]]
- - [[Hero]]
+## [[Home]]
+## Component
+* [[Navigation]]
+* [[Hero]]
