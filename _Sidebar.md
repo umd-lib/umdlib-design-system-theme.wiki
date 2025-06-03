@@ -3,6 +3,7 @@
 [[Foundations]]
 
 [[Components]]
+ * [[Button]]
  * [[Navigation]]
  * [[Hero]]
 
