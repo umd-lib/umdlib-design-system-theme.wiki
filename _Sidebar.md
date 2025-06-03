@@ -4,7 +4,6 @@
  * [[Heading]]
  * [[Text]]
  * [[Image]]
- * [[Link]]
 
 [[Components]]
  * [[Button]]
