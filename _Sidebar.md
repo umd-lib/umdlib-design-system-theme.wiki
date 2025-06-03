@@ -5,7 +5,7 @@
 [[Components]]
  * [[Button]]
  * [[Navigation]]
- * [[Hero]]
  * [[Side Navigation]]
+ * [[Hero]]
 
 [[Layout]]
