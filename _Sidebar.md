@@ -1,5 +1,7 @@
 [[Home]]
 
+[[Foundations]]
+
 [[Components]]
  * [[Navigation]]
  * [[Hero]]
