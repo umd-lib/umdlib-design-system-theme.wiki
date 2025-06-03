@@ -1,6 +1,10 @@
 [[Home]]
 
 [[Foundations]]
+ * [[Heading]]
+ * [[Text]]
+ * [[Image]]
+ * [[Link]]
 
 [[Components]]
  * [[Button]]
