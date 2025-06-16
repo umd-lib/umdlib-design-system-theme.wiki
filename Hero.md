@@ -81,6 +81,10 @@ This variant provides a button in the hero section, which can be used to link to
 
 ### Slots
 
+#### Hero Image Caption Text (WYSIWYG)
+
+The WYSIWYG editor is used for the hero image caption field. Using text format: Basic HTML.
+
 #### Description (WYSIWYG)
 
 The WYSIWYG editor is used for the description field.
