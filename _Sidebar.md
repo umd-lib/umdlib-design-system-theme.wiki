@@ -1,6 +1,7 @@
 [[Home]]
 
 [[Foundations]]
+ * [[Z-Index]]
  * [[Heading]]
  * [[Text]]
  * [[Image]]
