@@ -1,7 +1,7 @@
 [[Home]]
 
 [[Foundations]]
- * [[Z-Index]]
+ * [[Z‐Index]]
  * [[Heading]]
  * [[Text]]
  * [[Image]]
