@@ -38,30 +38,6 @@ This variant provides a button in the hero section, which can be used to link to
     <td>Defaults to light</td>
   </tr>
   <tr>
-    <td>Hero Image</td>
-    <td>Optional</td>
-    <td>Content image</td>
-    <td>16:9 aspect ratio, object-fit: cover</td>
-  </tr>
-  <tr>
-    <td>Hero Image Alt</td>
-    <td>Conditional</td>
-    <td>Alt text for the hero image</td>
-    <td>Required when Hero Image is used</td>
-  </tr>
-  <tr>
-    <td>Eyebrow Text</td>
-    <td>Optional</td>
-    <td>Category or short description</td>
-    <td>30 characters max</td>
-  </tr>
-  <tr>
-    <td>Hero Title</td>
-    <td>Required</td>
-    <td>Hero title</td>
-    <td>100 characters max</td>
-  </tr>
-  <tr>
     <td>Button Text</td>
     <td>Conditional</td>
     <td>Text for the CTA button</td>
@@ -81,11 +57,23 @@ This variant provides a button in the hero section, which can be used to link to
 
 ### Slots
 
-#### Hero Image Caption Text (WYSIWYG)
+#### 1. Eyebrow (String)
+
+The eyebrow text is optional and can be used to provide a category or short description. It is recommended to limit to 30 characters.
+
+#### 2. Hero Title (String)
+
+The hero title is required. It is recommended to limit to 100 characters for optimal display.
+
+#### 3. Hero Image (Media Image)
+
+The hero image is optional, and the alt text is managed in the media library. It defaults to a 16:9 aspect ratio and uses `object-fit: cover` for proper display.
+
+#### 4. Hero Image Caption Text (WYSIWYG)
 
 The WYSIWYG editor is used for the hero image caption field. Using text format: Basic HTML.
 
-#### Description (WYSIWYG)
+#### 5. Description (WYSIWYG)
 
 The WYSIWYG editor is used for the description field.
 
