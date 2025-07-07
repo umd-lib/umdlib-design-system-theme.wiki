@@ -2,14 +2,16 @@
 
 [[Foundations]]
  * [[Z‐Index]]
- * [[Heading]]
  * [[Text]]
+ * [[Heading]]
  * [[Image]]
 
 [[Components]]
  * [[Button]]
  * [[Navigation]]
  * [[Side Navigation]]
+ * [[Breadcrumb]]
+ * [[Alert]]
  * [[Hero]]
 
 [[Layout]]
