@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 This is a customized UMD Design System for the University Libraries, focused on content-heavy websites and the Libraries' specific needs. It is built on top of the [UMD Design System](https://designsystem.umd.edu/), which provides a foundation for consistent design across UMD's digital products.
 
