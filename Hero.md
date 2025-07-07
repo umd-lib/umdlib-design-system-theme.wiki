@@ -57,25 +57,44 @@ This variant provides a button in the hero section, which can be used to link to
 
 ### Slots
 
-#### 1. Eyebrow (String)
-
-The eyebrow text is optional and can be used to provide a category or short description. It is recommended to limit to 30 characters.
-
-#### 2. Hero Title (String)
-
-The hero title is required. It is recommended to limit to 100 characters for optimal display.
-
-#### 3. Hero Image (Media Image)
-
-The hero image is optional, and the alt text is managed in the media library. It defaults to a 16:9 aspect ratio and uses `object-fit: cover` for proper display.
-
-#### 4. Hero Image Caption Text (WYSIWYG)
-
-The WYSIWYG editor is used for the hero image caption field. Using text format: Basic HTML.
-
-#### 5. Description (WYSIWYG)
-
-The WYSIWYG editor is used for the description field.
+<table>
+    <tr>
+        <td>Field</td>
+        <td>Type</td>
+        <td>Requirement</td>
+        <td>Description</td>
+    </tr>
+    <tr>
+        <td>Eyebrow</td>
+        <td>String</td>
+        <td>Optional</td>
+        <td>The eyebrow text can be used to provide a category or short description. It is recommended to limit to 30 characters.</td>
+    </tr>
+    <tr>
+        <td>Hero Title</td>
+        <td>String</td>
+        <td>Required</td>
+        <td>It is recommended to limit to 100 characters for optimal display.</td>
+    </tr>
+    <tr>
+        <td>Hero Image</td>
+        <td>Media Image</td>
+        <td>Optional</td>
+        <td>The alt text is managed in the media library. It defaults to a 16:9 aspect ratio and uses object-fit: cover for proper display.</td>
+    </tr>
+    <tr>
+        <td>Hero Image Caption Text</td>
+        <td>WYSIWYG</td>
+        <td>Optional</td>
+        <td>The WYSIWYG editor is used for the hero image caption field. Using text format: Basic HTML.</td>
+    </tr>
+    <tr>
+        <td>Description</td>
+        <td>WYSIWYG</td>
+        <td>optional</td>
+        <td>The WYSIWYG editor is used for the description field.</td>
+    </tr>
+</table>
 
 ## Embedded Components
 
