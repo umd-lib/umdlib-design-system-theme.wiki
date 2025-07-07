@@ -5,6 +5,7 @@
  * [[Text]]
  * [[Heading]]
  * [[Image]]
+ * [[Icon]]
 
 [[Components]]
  * [[Button]]
@@ -13,5 +14,6 @@
  * [[Breadcrumb]]
  * [[Alert]]
  * [[Hero]]
+ * [[Card]]
 
 [[Layout]]
