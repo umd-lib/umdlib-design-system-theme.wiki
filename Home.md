@@ -26,7 +26,3 @@ Therefore, there are two main parts in this design system wiki:
 
 - **Components**: These are the individual UI elements that can be used to build pages. They are designed to be reusable and customizable, allowing for consistent design across different parts of the website.
 - **Layout**: This provides the structure and arrangement of components on a page. It allows for flexible and responsive design, ensuring that the content is presented in an organized and user-friendly manner.
-
-## Icon System
-
-Other than icons from the UMD Design System, this design system also uses [Lucide Icons](https://lucide.dev/) for its iconography. Lucide is an open-source icon library that provides a consistent and modern set of SVG icons, ensuring visual clarity and accessibility across the Libraries' digital presence.
