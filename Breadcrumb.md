@@ -4,7 +4,9 @@
 
 ## Introduction
 
-This is the custom breadcrumb component for the Libraries. It uses a customized navigation template with the UMD Libraries Design System’s custom styles. If the UMD Libraries Theme is installed and set as the default, it will be available as a block called "Breadcrumb".
+This is the custom breadcrumb component for the Libraries. It uses a customized navigation template with the UMD Libraries Design System’s custom styles. 
+
+If the UMD Libraries Theme is installed and set as the default, it will be available as a block called "Breadcrumb".
 
 ## Component Structure
 
