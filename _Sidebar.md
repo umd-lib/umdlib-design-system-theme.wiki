@@ -1,14 +1,11 @@
 [[Home]]
----
 
 [[Foundations]]
----
  * [[Z‐Index]]
  * [[Typography]]
  * [[Icon]]
 
 [[Components]]
----
  * [[Button]]
  * [[Image]]
  * [[Text]]
@@ -29,4 +26,3 @@
  * [[Event]]
 
 [[Layout]]
----
