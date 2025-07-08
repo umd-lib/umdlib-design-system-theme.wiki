@@ -14,19 +14,38 @@ Visually, the main and utility navigation are displayed as a two-row horizontal 
 
 ### Slots
 
-#### 1. Main Navigation
-
-This serves as the primary navigation for the website. It should include only internal links; functional elements should not be placed here.
-
-#### 2. Utility Navigation
-
-This serves as sub-navigation to the main navigation. In addition to sub-content, additional information such as system status or search can be placed here. There are two types of dropdowns available: a regular two-level link dropdown and a utility block content dropdown for further customization.
-
-_Note: When the navigation component is used on sub-Libraries sites, it should include a link back to the main website as the first item in the utility navigation._
-
-#### 3. Search
-
-If a search option is needed in the navigation, insert the raw HTML code for the search feature into this slot using the WYSIWYG editor.
+<table>
+  <tr>
+    <td>Field</td>
+    <td>Type</td>
+    <td>Requirement</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>Main Navigation</td>
+    <td>Block</td>
+    <td>Required</td>
+    <td>
+      This serves as the primary navigation for the website. It should include only internal links; functional elements should not be placed here.
+    </td>
+  </tr>
+  <tr>
+    <td>Utility Navigation</td>
+    <td>Block</td>
+    <td>Optional</td>
+    <td>
+     This serves as sub-navigation to the main navigation. In addition to sub-content, additional information such as system status or search can be placed here. There are two types of dropdowns available: a regular two-level link dropdown and a utility block content dropdown for further customization.
+    </td>
+  </tr>
+  <tr>
+    <td>Search</td>
+    <td>WYSIWYG</td>
+    <td>Optional</td>
+    <td>
+      If a search option is needed in the navigation, insert the raw HTML code for the search feature into this slot using the WYSIWYG editor.
+    </td>
+  </tr>
+</table>
 
 ## Related Child Components / Blocks
 
