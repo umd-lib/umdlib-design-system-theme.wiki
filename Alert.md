@@ -48,13 +48,30 @@ This variant provides button functionality for linking to a specific page, as we
 
 ### Slots
 
-#### 1. Hero Title (String)
-
-The hero title is required. It is recommended to limit to 100 characters for optimal display.
-
-#### 2. Alert Description (WYSIWYG)
-
-The WYSIWYG editor is used for the description field.
+<table>
+  <tr>
+    <td>Field</td>
+    <td>Type</td>
+    <td>Requirement</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>Alert Title</td>
+    <td>String</td>
+    <td>Required</td>
+    <td>
+      It is recommended to limit it to 100 characters for optimal display.
+    </td>
+  </tr>
+  <tr>
+    <td>Alert Description</td>
+    <td>WYSIWYG</td>
+    <td>Optional</td>
+    <td>
+      The WYSIWYG editor is used for the description field.
+    </td>
+  </tr>
+</table>
 
 ## Embedded Components
 
