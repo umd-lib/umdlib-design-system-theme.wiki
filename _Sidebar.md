@@ -6,12 +6,14 @@
  * [[Icon]]
 
 [[Components]]
----
+
+***
  * [[Button]]
  * [[Image]]
  * [[Text]]
  * [[Heading]]
----
+***
+
  * [[Navigation]]
  * [[Side Navigation]]
  * [[Breadcrumb]]
