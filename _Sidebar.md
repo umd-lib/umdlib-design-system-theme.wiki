@@ -27,5 +27,5 @@
 
 [[Layout]]
  * [[Base Layout (Drupal Block Layout)]]
- * [[Content Area Layout (Drupal Layout Builder)]]
+ * [[Content Area Layout (Layout Builder)]]
  * [[UMD Libraries Layout]]
