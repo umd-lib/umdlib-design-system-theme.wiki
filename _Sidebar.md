@@ -26,3 +26,6 @@
  * [[Event]]
 
 [[Layout]]
+ * [[Base Layout (Drupal Block Layout)]]
+ * [[Content Area Layout (Drupal Layout Builder)]]
+ * [[UMD Libraries Layout]]
