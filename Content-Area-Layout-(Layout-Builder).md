@@ -2,11 +2,11 @@ All components other than those mentioned in the Base Layout section should be m
 
 When using Layout Builder, it is recommended to use only the "UMD Libraries Layout" option when adding a new section, as it should provide most of the needed layout options.
 
-#### Page Structure
+## Page Structure
 
 Pages can be divided into two main types:
 
-##### 1. Pages with a Hero section
+### 1. Pages with a Hero section
 
 Ideally, use only two sections to set up the layout for these pages:
 
@@ -16,7 +16,7 @@ Ideally, use only two sections to set up the layout for these pages:
 - **Content section** (with or without sidebar)  
    Use one section from the UMD Libraries Layout. If the option exists, choose to use <main>. Based on the page content, you can set up the layout as needed. One thing to note is that the main content area should not use the full-width layout, since that is designed for elements (such as the hero) that take up the full width.
 
-##### 2. Pages without a Hero section
+### 2. Pages without a Hero section
 
 Ideally, use only one section to set up the layout for these pages:
 
