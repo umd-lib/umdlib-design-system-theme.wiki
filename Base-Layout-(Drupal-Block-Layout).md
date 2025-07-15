@@ -11,10 +11,10 @@ It is recommended to follow the order of regions below:
 
 ### 1. Header
 
-- School-wide header (if applicable)
+- School-wide header (if needed)
 - UMD Lib Navigation
-- UMD Lib Chat Widget (if applicable)
-- UMD Lib Alert (if applicable)
+- UMD Lib Chat Widget (if needed)
+- UMD Lib Alert (if needed)
 
 ### 2. Content
 
@@ -26,3 +26,8 @@ This region should be managed by Layout Builder.
 - UMD Lib Footer
 
 Other components, blocks, or any other content should not be managed by Block Layout. Instead, they should be managed by Layout Builder in the content area.
+
+### Basic Layout Example
+This demonstrates the layout structure from the site visitor's point of view.
+<img width="720px" alt="image" src="https://github.com/user-attachments/assets/7c80bbec-a648-48fb-a2af-4b0dfa9c99dd" />
+
