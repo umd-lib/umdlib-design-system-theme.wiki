@@ -2,45 +2,36 @@
 
 [Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=106-2&t=m3Pnqs5iEKG1hfgB-1)
 
-## Introduction
+## Overview
 
-The button component is a styled link that serves as a call-to-action (CTA) in various contexts, such as hero sections or component-level actions. It is designed to be visually distinct and easily recognizable, encouraging user interaction.
+The Call-to-Action (CTA) Button is a primary interface element designed to prompt users to take specific, important actions. This component should be used exclusively for interactive elements that trigger an action, not for navigation links.
 
-Buttons that trigger specific actions are not included in this component, as such use cases are uncommon in the Libraries' design system. For those scenarios, a different component or custom implementation may be required.
+## Usage
 
-## Component Structure
+### When to Use
 
-### Variants
+- For primary actions that submit data or trigger processes
+- When you need to draw attention to the most important action on a page
+- For actions that change state or perform operations
 
-There are two variants: Primary and Secondary. Both function as styled links rather than traditional buttons. Disabled states are not supported.
+### When NOT to Use
 
-#### 1. Primary
+- For links - use the [[Emphasized Link]] component instead
 
-The default variant of the button component.
+## Implementation
 
-#### 2. Secondary
+Apply the `umd-lib` class to any `<button>` element to style it as a CTA Button.
 
-The Secondary variant is recommended for use alongside other content, such as a link below a title or description. It is designed to be less prominent than the Primary variant.
+## Component Relationships
 
-### Props
+### Button Variants in the default UMD Design System
 
-<table>
-  <tr>
-    <td>Field</td>
-    <td>Requirement</td>
-    <td>Description</td>
-    <td>Note</td>
-  </tr>
-  <tr>
-    <td>Button Text</td>
-    <td>Required</td>
-    <td>The text displayed on the button</td>
-    <td>Recommended to keep under 50 characters</td>
-  </tr>
-  <tr>
-    <td>Button URL</td>
-    <td>Required</td>
-    <td>The link for the button</td>
-    <td></td>
-  </tr>
-</table>
+- CTA Button (Primary): Uses the Primary Button style from the UMD Design System for <button> elements
+- Emphasized Link: Replaces the Secondary Button style for <a> elements to maintain semantic HTML
+
+This separation ensures proper distinction between actions (buttons) and navigation (links)
+
+### Related Components
+
+- [[Emphasized Link]]: For navigation/link that needs visual prominence
+- [[Link]]: For inline link within content
