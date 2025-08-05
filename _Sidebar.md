@@ -4,6 +4,7 @@
  * [[Z‐Index]]
  * [[Typography]]
  * [[Icon]]
+ * [[Link]]
 
 [[Components]]
  * [[CTA Button]]
