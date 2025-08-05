@@ -4,54 +4,32 @@
 
 ## Introduction
 
-This is the custom alert component for the Libraries. It updates the typography and layout spacing to ensure consistency with the overall design system.
+This is the custom alert component for the Libraries. It updates the typography, layout spacing, and button to ensure consistency with the overall design system.
 
 ## Component Structure
 
-The alert component consists of a title, an optional description, and an optional call-to-action (CTA) button. It is designed to provide important information or announcements to users in a clear and visually appealing manner.
+The alert component consists of a title, an optional description, and an optional emphasized link. It is designed to provide important information or announcements to users in a clear and visually appealing manner.
 
-### Variants
+### Variants(Props)
 
 There are two variants: In-Page Alert and Site-Wide Alert.
 
 #### 1. In-Page Alert
 
-This is the default variant of the alert component. It is designed for use at the page level, typically at the top of the page under the hero section or the page title, to provide important information or announcements related to that page.
+This is the **default variant** of the alert component. It is designed for use at the page level, typically at the top of the page under the hero section or the page title, to provide important information or announcements related to that page.
 
 #### 2. Site-Wide Alert
 
 This variant is used for site-wide announcements or alerts that need to be displayed prominently across multiple pages. It is typically placed at the top of the page, above the hero section and below the navigation, to ensure visibility.
-This variant provides button functionality for linking to a specific page, as well as a button to close the alert.
+This variant provides link functionality for linking to a specific page, as well as a button to close the alert.
 
-### Props
-
-<table>
-  <tr>
-    <td>Field</td>
-    <td>Requirement</td>
-    <td>Description</td>
-    <td>Note</td>
-  </tr>
-  <tr>
-    <td>Button Text</td>
-    <td>Conditional</td>
-    <td>Text for the CTA button</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Button URL</td>
-    <td>Conditional</td>
-    <td>Link for the CTA button</td>
-    <td></td>
-  </tr>
-</table>
 
 ### Slots
 
 <table>
   <tr>
     <td>Field</td>
-    <td>Type</td>
+    <td>Data Type</td>
     <td>Requirement</td>
     <td>Description</td>
   </tr>
@@ -71,10 +49,22 @@ This variant provides button functionality for linking to a specific page, as we
       The WYSIWYG editor is used for the description field.
     </td>
   </tr>
+  <tr>
+    <td>Link Text</td>
+    <td>String</td>
+    <td>Conditional</td>
+    <td>Text for the emphasized link</td>
+  </tr>
+  <tr>
+    <td>Link URL</td>
+    <td>String</td>
+    <td>Conditional</td>
+    <td>Link for the emphasized link</td>
+  </tr>
 </table>
 
 ## Embedded Components
 
-### [Component] UMD Lib Button
+### [Component] UMD Lib Emphasized Link
 
-The UMD Lib Button (Primary variant) is used for the CTA button in the hero section when the Overlay variant is selected. It follows all constraints and styles defined in the UMD Lib Button component.
+The UMD Lib Emphasized Link is used to provide users with more information regarding the alert information. It follows all constraints and styles defined in the UMD Lib Emphasized Link component.
