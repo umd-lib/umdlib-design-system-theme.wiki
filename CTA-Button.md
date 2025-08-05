@@ -24,12 +24,11 @@ Apply the `umd-lib` class to any `<button>` element to style it as a CTA Button.
 
 ## Component Relationships
 
-### Button Variants in the default UMD Design System
+### Button Variants in the Default UMD Design System
+- CTA Button (Primary): Uses the Primary Button style from the UMD Design System for `<button>` elements
+- Emphasized Link: Replaces the Secondary Button style for `<a>` elements to maintain semantic HTML
 
-- CTA Button (Primary): Uses the Primary Button style from the UMD Design System for <button> elements
-- Emphasized Link: Replaces the Secondary Button style for <a> elements to maintain semantic HTML
-
-This separation ensures proper distinction between actions (buttons) and navigation (links)
+This separation ensures proper distinction between actions (buttons) and navigation (links).
 
 ### Related Components
 
