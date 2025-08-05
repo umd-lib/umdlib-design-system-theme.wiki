@@ -6,7 +6,8 @@
  * [[Icon]]
 
 [[Components]]
- * [[Button]]
+ * [[CTA Button]]
+ * [[Emphasized Link]]
  * [[Image]]
  * [[Text]]
  * [[Heading]]
