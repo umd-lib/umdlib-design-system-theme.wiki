@@ -13,7 +13,7 @@ Images should not be embedded directly into the content using the WYSIWYG editor
 ### Variants
 
 There are five variants, with the main difference being the aspect ratio of the image. The image will always take up the full width of the content area, and the height will adjust based on the selected aspect ratio.
-The default variant is Freeform, which is based on the image's original aspect ratio. The other variants are predefined aspect ratios that can be selected based on content needs.
+The default variant is **Freeform**, which is based on the image's original aspect ratio. The other variants are predefined aspect ratios that can be selected based on content needs.
 
 #### 1. 1/1
 
@@ -46,11 +46,16 @@ Aspect ratio auto
   </tr>
   <tr>
     <td>Image</td>
-    <td>Media Image</td>
+    <td>Media Image URL</td>
     <td>Required</td>
-    <td>
-      The alt text is managed in the media library. The aspect ratio follows the
-      selected variant and uses object-fit: cover for proper display.
+    <td>The aspect ratio follows the selected variant, defaults to freeform, and uses object-fit: cover for proper display.
+    </td>
+  </tr>
+  <tr>
+    <td>Image Alt Text</td>
+    <td>String</td>
+    <td>Required</td>
+    <td>The alt text for the image.
     </td>
   </tr>
   <tr>
