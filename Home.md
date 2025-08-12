@@ -17,7 +17,7 @@ For the best experience, the following packages are required to be installed in 
 - [UMD Libraries Social Icons](https://github.com/umd-lib/umdds-social-icons)
 - [UMD Libraries UI Pattern Source](https://github.com/umd-lib/umdlib-ui-pattern-sources)
 
-In the appearance settings of your Drupal site, you will need to install "UMD Libraries Design System Theme - Base" and set the "UMD Libraries Theme" to default. This will ensure that all components and styles are properly applied across your site.
+In the appearance settings of your Drupal site, you will need to install "UMD Design System Base Drupal Theme(Provided by the UMD Libraries)" and set the "UMD Libraries Theme" to default. This will ensure that all components and styles are properly applied across your site.
 
 ## Design System Overview
 
