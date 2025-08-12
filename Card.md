@@ -36,24 +36,6 @@ This variant provides a simple card with an icon of the user's choice. It is use
     <td>Note</td>
   </tr>
   <tr>
-    <td>Button Text</td>
-    <td>Conditional</td>
-    <td>Text for the CTA button.</td>
-    <td>
-      Only available for the Standard and Overlay variants; required if Button
-      URL is used.
-    </td>
-  </tr>
-  <tr>
-    <td>Button URL</td>
-    <td>Conditional</td>
-    <td>Link for the CTA button.</td>
-    <td>
-      Only available for the Standard and Overlay variants; required if Button
-      Text is used.
-    </td>
-  </tr>
-  <tr>
     <td>Icon Name</td>
     <td>Optional</td>
     <td>Icon for the Icon variant.</td>
@@ -75,12 +57,15 @@ This variant provides a simple card with an icon of the user's choice. It is use
   </tr>
   <tr>
     <td>Card Image</td>
-    <td>Media Image</td>
+    <td>Media Image URL</td>
     <td>Optional</td>
-    <td>
-      The alt text is managed in the media library. It defaults to a 3:2 aspect
-      ratio and uses object-fit: cover for proper display.
-    </td>
+    <td>It defaults to a 3:2 aspect ratio and uses object-fit: cover for proper display.</td>
+  </tr>
+  <tr>
+    <td>Card Image Alt Text</td>
+    <td>String</td>
+    <td>Conditional</td>
+    <td>Required if the Card Image is used.</td>
   </tr>
   <tr>
     <td>Eyebrow Text</td>
@@ -123,10 +108,24 @@ This variant provides a simple card with an icon of the user's choice. It is use
       text format. Avoid adding links or anything other than pure text.
     </td>
   </tr>
+  <tr>
+    <td>Link Text</td>
+    <td>String</td>
+    <td>Conditional</td>
+    <td>Text for the emphasized link. Only available for the Standard and Overlay variants; required if Link
+      URL is used.</td>
+  </tr>
+  <tr>
+    <td>Link URL</td>
+    <td>String</td>
+    <td>Conditional</td>
+    <td>Link for the emphasized link. Only available for the Standard and Overlay variants; required if Link
+      Text is used.</td>
+  </tr>
 </table>
 
 ## Embedded Components
 
-### [Component] UMD Lib Button
+### [Component] UMD Lib Emphasized Link
 
-The UMD Lib Button (Primary and Secondary variants) is used for the CTA button in the Card. It follows all constraints and styles defined in the UMD Lib Button component.
+The UMD Lib Emphasized Link is used to add the link information in the Card. It follows all constraints and styles defined in the UMD Lib Emphasized Link.
