@@ -10,7 +10,7 @@ While this is designed and developed for the Libraries, it can be used by other 
 
 For the best experience, the following packages are required to be installed in your Drupal site:
 
-- [UMD Libraries Design System Drupal Theme - Base](https://github.com/umd-lib/umd-design-system-theme)
+- [UMD Design System Base Drupal Theme(Provided by the UMD Libraries)](https://github.com/umd-lib/umd-design-system-theme)
 - [UMD Libraries Theme](https://github.com/umd-lib/umdlib-design-system-theme)
 - [UMD Libraries Layout Tools](https://github.com/umd-lib/umdlib-ds-layout-tools)
 - [UMD Libraries Sidebar Menu](https://github.com/umd-lib/umdds-sidebar-menu)
