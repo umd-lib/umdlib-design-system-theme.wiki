@@ -12,18 +12,19 @@ While this is designed and developed for the Libraries, it can be used by other 
 
 For the best experience, the following packages are required to be installed in your Drupal site:
 
-- [UMD Design System Base Drupal Theme(Provided by the UMD Libraries)](https://github.com/umd-lib/umd-design-system-theme)
 - [UMD Libraries Theme](https://github.com/umd-lib/umdlib-design-system-theme)
 - [UMD Libraries Layout Tools](https://github.com/umd-lib/umdlib-ds-layout-tools)
 - [UMD Libraries Sidebar Menu](https://github.com/umd-lib/umdds-sidebar-menu)
 - [UMD Libraries Social Icons](https://github.com/umd-lib/umdds-social-icons)
 - [UMD Libraries UI Pattern Source](https://github.com/umd-lib/umdlib-ui-pattern-sources)
 
-In the appearance settings of your Drupal site, you will need to install "UMD Design System Base Drupal Theme(Provided by the UMD Libraries)" and set the "UMD Libraries Theme" to default. This will ensure that all components and styles are properly applied across your site.
+In the appearance settings of your Drupal site, you will need to install and set the "UMD Libraries Theme" to the default. This will ensure that all components and styles are properly applied across your site.
 
 ## Design System Overview
 
-This solution utilizes Single Directory Components (SDCs) and the Layout Builder to provide a comprehensive design system implementation.
+This solution utilizes Single Directory Components (SDCs) and the Layout Builder to provide a comprehensive design system implementation. The styling is implemented using design tokens defined in `base.css`, which creates and maintains consistent styling across all components while remaining flexible and adaptable.
+
+**Design tokens** are centralized style variables (such as colors, spacing, typography, and other visual properties) that ensure visual consistency throughout the system. This token-based approach makes it easy to adapt this design system to other design systems or brand requirements—simply update the design token values in `base.css` rather than modifying individual component styles.
 
 Therefore, there are two main parts in this design system wiki:
 
