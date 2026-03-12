@@ -35,37 +35,69 @@ Aspect ratio 16:9
 
 Aspect ratio auto
 
+### Props
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Orientation</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>The layout orientation of the image and its caption.</td>
+      <td>Options: landscape, portrait. Defaults to landscape. Use portrait when the image is taller than it is wide and the caption should appear beside it.</td>
+    </tr>
+    <tr>
+      <td>Component ID</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>An ID for the component, useful for in-page anchor linking.</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
 ### Slots
 
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Type</td>
-    <td>Requirement</td>
-    <td>Description</td>
-  </tr>
-  <tr>
-    <td>Image</td>
-    <td>Media Image URL</td>
-    <td>Required</td>
-    <td>The aspect ratio follows the selected variant, defaults to freeform, and uses object-fit: cover for proper display.
-    </td>
-  </tr>
-  <tr>
-    <td>Image Alt Text</td>
-    <td>String</td>
-    <td>Required</td>
-    <td>The alt text for the image.
-    </td>
-  </tr>
-  <tr>
-    <td>Image Caption</td>
-    <td>WYSIWYG</td>
-    <td>Optional</td>
-    <td>
-      It is recommended to have a caption. The alt text will not be shown here
-      automatically. The WYSIWYG editor is used for the image caption field,
-      using the text format: Basic HTML. It can include links, bold, and italic.
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Image</td>
+      <td>Media Image URL</td>
+      <td>Required</td>
+      <td>The image to display. Uses object-fit: cover, so the image is cropped to fill the selected aspect ratio.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Image Alt Text</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>Alt text for the image.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Image Caption</td>
+      <td>WYSIWYG</td>
+      <td>Optional</td>
+      <td>A caption displayed below the image. The alt text is not shown automatically — write a caption separately if needed.</td>
+      <td>Use the text format: Basic HTML. Supports links, bold, and italic.</td>
+    </tr>
+  </tbody>
 </table>

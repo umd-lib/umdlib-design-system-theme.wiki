@@ -29,99 +29,117 @@ This variant provides a simple card with an icon of the user's choice. It is use
 ### Props
 
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Requirement</td>
-    <td>Description</td>
-    <td>Note</td>
-  </tr>
-  <tr>
-    <td>Icon Name</td>
-    <td>Optional</td>
-    <td>Icon for the Icon variant.</td>
-    <td>
-      Name of the icon to display in the card (only for the Icon variant).
-      Please refer to the Lucide icons documentation for available icons.
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Heading Level</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The HTML heading level for the card title.</td>
+      <td>Options: h2–h6. Defaults to h3. Choose based on the heading hierarchy of the page.</td>
+    </tr>
+    <tr>
+      <td>Icon Name</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>The name of the icon to display in the card.</td>
+      <td>Only applies to the Icon variant. Refer to the <a href="https://lucide.dev/icons/">Lucide icons documentation</a> for available icon names.</td>
+    </tr>
+    <tr>
+      <td>Component ID</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>An ID for the component, useful for in-page anchor linking.</td>
+      <td></td>
+    </tr>
+  </tbody>
 </table>
 
 ### Slots
 
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Type</td>
-    <td>Requirement</td>
-    <td>Description</td>
-  </tr>
-  <tr>
-    <td>Card Image</td>
-    <td>Media Image URL</td>
-    <td>Optional</td>
-    <td>It defaults to a 3:2 aspect ratio and uses object-fit: cover for proper display.</td>
-  </tr>
-  <tr>
-    <td>Card Image Alt Text</td>
-    <td>String</td>
-    <td>Conditional</td>
-    <td>Required if the Card Image is used.</td>
-  </tr>
-  <tr>
-    <td>Eyebrow Text</td>
-    <td>String</td>
-    <td>Optional</td>
-    <td>
-      The eyebrow text can be used to provide a category or short description.
-      It is recommended to limit it to 30 characters.
-    </td>
-  </tr>
-  <tr>
-    <td>Card Title</td>
-    <td>String</td>
-    <td>Required</td>
-    <td>
-      It is recommended to limit it to 100 characters for optimal display.
-    </td>
-  </tr>
-  <tr>
-    <td>Card URL</td>
-    <td>String</td>
-    <td>Required</td>
-    <td>This is the main link the card uses for the card title.</td>
-  </tr>
-  <tr>
-    <td>Date</td>
-    <td>Date</td>
-    <td>Optional</td>
-    <td>
-      This is used to show the date information. The format should be "July 4,
-      2025".
-    </td>
-  </tr>
-  <tr>
-    <td>Description</td>
-    <td>WYSIWYG</td>
-    <td>Optional</td>
-    <td>
-      The WYSIWYG editor is used for the description field and should use plain
-      text format. Avoid adding links or anything other than pure text.
-    </td>
-  </tr>
-  <tr>
-    <td>Link Text</td>
-    <td>String</td>
-    <td>Conditional</td>
-    <td>Text for the emphasized link. Only available for the Standard and Overlay variants; required if Link
-      URL is used.</td>
-  </tr>
-  <tr>
-    <td>Link URL</td>
-    <td>String</td>
-    <td>Conditional</td>
-    <td>Link for the emphasized link. Only available for the Standard and Overlay variants; required if Link
-      Text is used.</td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Card Image</td>
+      <td>Media Image URL</td>
+      <td>Optional</td>
+      <td>It defaults to a 3:2 aspect ratio and uses object-fit: cover for proper display.</td>
+      <td>Not available on the Icon variant.</td>
+    </tr>
+    <tr>
+      <td>Card Image Alt Text</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>Alt text for the card image.</td>
+      <td>Required if Card Image is used.</td>
+    </tr>
+    <tr>
+      <td>Eyebrow Text</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>A short label displayed above the title, used for category or content type.</td>
+      <td>Recommended to limit to 30 characters.</td>
+    </tr>
+    <tr>
+      <td>Card Title</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The title of the card.</td>
+      <td>Recommended to limit to 100 characters for optimal display.</td>
+    </tr>
+    <tr>
+      <td>Card URL</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The main link used for the card title.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Date</td>
+      <td>Date</td>
+      <td>Optional</td>
+      <td>The date associated with the card content.</td>
+      <td>Use the format "Month Date, Year" (e.g., "July 4, 2025"). Not available on the Icon variant.</td>
+    </tr>
+    <tr>
+      <td>Description</td>
+      <td>WYSIWYG</td>
+      <td>Optional</td>
+      <td>A brief description of the card content.</td>
+      <td>Use plain text format. Avoid adding links or complex formatting. Not available on the Icon variant.</td>
+    </tr>
+    <tr>
+      <td>Link Text</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>Text for the emphasized link at the bottom of the card.</td>
+      <td>Standard and Overlay variants only. Required if Link URL is used.</td>
+    </tr>
+    <tr>
+      <td>Link URL</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>URL for the emphasized link at the bottom of the card.</td>
+      <td>Standard and Overlay variants only. Required if Link Text is used.</td>
+    </tr>
+  </tbody>
 </table>
 
 ## Embedded Components

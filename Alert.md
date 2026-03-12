@@ -10,7 +10,7 @@ This is the custom alert component for the Libraries. It updates the typography,
 
 The alert component consists of a title, an optional description, and an optional emphasized link. It is designed to provide important information or announcements to users in a clear and visually appealing manner.
 
-### Variants(Props)
+### Variants
 
 There are two variants: In-Page Alert and Site-Wide Alert.
 
@@ -24,43 +24,78 @@ This variant is used for site-wide announcements or alerts that need to be displ
 This variant provides link functionality for linking to a specific page, as well as a button to close the alert.
 
 
+### Props
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Heading Level</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>The HTML heading level for the alert title.</td>
+      <td>In-Page variant only. Options: h2–h6. Defaults to h2.</td>
+    </tr>
+    <tr>
+      <td>Component ID</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>An ID for the component, useful for in-page anchor linking.</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
 ### Slots
 
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Data Type</td>
-    <td>Requirement</td>
-    <td>Description</td>
-  </tr>
-  <tr>
-    <td>Alert Title</td>
-    <td>String</td>
-    <td>Required</td>
-    <td>
-      It is recommended to limit it to 100 characters for optimal display.
-    </td>
-  </tr>
-  <tr>
-    <td>Alert Description</td>
-    <td>WYSIWYG</td>
-    <td>Optional</td>
-    <td>
-      The WYSIWYG editor is used for the description field.
-    </td>
-  </tr>
-  <tr>
-    <td>Link Text</td>
-    <td>String</td>
-    <td>Conditional</td>
-    <td>Text for the emphasized link</td>
-  </tr>
-  <tr>
-    <td>Link URL</td>
-    <td>String</td>
-    <td>Conditional</td>
-    <td>Link for the emphasized link</td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alert Title</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The title of the alert.</td>
+      <td>Recommended to limit to 100 characters for optimal display.</td>
+    </tr>
+    <tr>
+      <td>Alert Description</td>
+      <td>WYSIWYG</td>
+      <td>Optional</td>
+      <td>Additional descriptive content for the alert.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Link Text</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>Text for the emphasized link.</td>
+      <td>Required if Link URL is used.</td>
+    </tr>
+    <tr>
+      <td>Link URL</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>URL for the emphasized link.</td>
+      <td>Required if Link Text is used.</td>
+    </tr>
+  </tbody>
 </table>
 
 ## Embedded Components

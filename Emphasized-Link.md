@@ -13,29 +13,65 @@ The Emphasized Link is a link component designed for links that need to stand ou
 - Don't use the emphasized link directly in paragraphs; instead, use [[Link]], which is the default style for the `<a>` element
 
 ## Component Structure
-### Slots
+
+### Props
+
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Requirement</td>
-    <td>Data Type</td>
-    <td>Description</td>
-    <td>Note</td>
-  </tr>
-  <tr>
-    <td>Link Text</td>
-    <td>Required</td>
-    <td>String</td>
-    <td>The text displayed on the emphasized link</td>
-    <td>Recommend keeping under 50 characters</td>
-  </tr>
-  <tr>
-    <td>Link URL</td>
-    <td>Required</td>
-    <td>String</td>
-    <td>The link for the emphasized link</td>
-    <td></td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Bottom Margin</td>
+      <td>Boolean</td>
+      <td>Optional</td>
+      <td>Adds a bottom margin below the link.</td>
+      <td>Defaults to false. Enable only if this is the last item in the content area.</td>
+    </tr>
+    <tr>
+      <td>Component ID</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>An ID for the component, useful for in-page anchor linking.</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+### Slots
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Link Text</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The text displayed on the emphasized link.</td>
+      <td>Recommended to keep under 50 characters.</td>
+    </tr>
+    <tr>
+      <td>Link URL</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The URL for the emphasized link.</td>
+      <td></td>
+    </tr>
+  </tbody>
 </table>
 
 ## Component Relationships

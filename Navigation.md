@@ -12,39 +12,60 @@ The navigation component consists of three slots: "Main Navigation", "Utility Na
 
 Visually, the main and utility navigation are displayed as a two-row horizontal navigation bar. The main navigation links appear on the bottom row, while the utility navigation links are on the top row. The search and utility navigation share the same row, with the search positioned to the right of the utility navigation.
 
+### Props
+
+<table>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Alternative Logo URL</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>An alternate URL to an SVG file to use as the logo instead of the default UMD Libraries logo.</td>
+      <td>Must be an SVG with dimensions of 300×90 (or a matching ratio). Leave empty to use the default logo.</td>
+    </tr>
+  </tbody>
+</table>
+
 ### Slots
 
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Type</td>
-    <td>Requirement</td>
-    <td>Description</td>
-  </tr>
-  <tr>
-    <td>Main Navigation</td>
-    <td>Block</td>
-    <td>Required</td>
-    <td>
-      This serves as the primary navigation for the website. It should include only internal links; functional elements should not be placed here.
-    </td>
-  </tr>
-  <tr>
-    <td>Utility Navigation</td>
-    <td>Block</td>
-    <td>Optional</td>
-    <td>
-     This serves as sub-navigation to the main navigation. In addition to sub-content, additional information such as system status or search can be placed here. There are two types of dropdowns available: a regular two-level link dropdown and a utility block content dropdown for further customization.
-    </td>
-  </tr>
-  <tr>
-    <td>Search</td>
-    <td>WYSIWYG</td>
-    <td>Optional</td>
-    <td>
-      If a search option is needed in the navigation, insert the raw HTML code for the search feature into this slot using the WYSIWYG editor.
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Main Navigation</td>
+      <td>Block</td>
+      <td>Required</td>
+      <td>The primary navigation for the website. Should include only internal links; functional elements should not be placed here.</td>
+    </tr>
+    <tr>
+      <td>Utility Navigation</td>
+      <td>Block</td>
+      <td>Optional</td>
+      <td>Sub-navigation for supplemental links and utility content. Supports two dropdown types: a regular two-level link dropdown and a utility block content dropdown.</td>
+    </tr>
+    <tr>
+      <td>Search</td>
+      <td>WYSIWYG</td>
+      <td>Optional</td>
+      <td>If a search option is needed, insert the raw HTML code for the search feature using the WYSIWYG editor.</td>
+    </tr>
+  </tbody>
 </table>
 
 ## Related Child Components / Blocks
@@ -71,4 +92,6 @@ This is the custom utility component for the Libraries. It displays utility feat
 
 The logo height is limited to 64px, with no restriction on width. The logo should maintain its original aspect ratio.
 
-To replace the logo, simply replace the `logo.svg` and `logo-dark.svg` files in the theme's assets folder. The logo should be a vector image (SVG) for optimal scalability and performance.
+To replace the logo site-wide, replace the `logo.svg` and `logo-dark.svg` files in the theme's assets folder. The logo should be a vector image (SVG) for optimal scalability and performance.
+
+Alternatively, use the **Alternative Logo URL** prop to provide a different logo for a specific instance of the Navigation component without replacing the theme files.
