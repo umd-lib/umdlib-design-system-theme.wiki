@@ -125,25 +125,6 @@ This variant provides a simple card with an icon of the user's choice. It is use
       <td>A brief description of the card content.</td>
       <td>Use plain text format. Avoid adding links or complex formatting. Not available on the Icon variant.</td>
     </tr>
-    <tr>
-      <td>Link Text</td>
-      <td>String</td>
-      <td>Conditional</td>
-      <td>Text for the emphasized link at the bottom of the card.</td>
-      <td>Standard and Overlay variants only. Required if Link URL is used.</td>
-    </tr>
-    <tr>
-      <td>Link URL</td>
-      <td>String</td>
-      <td>Conditional</td>
-      <td>URL for the emphasized link at the bottom of the card.</td>
-      <td>Standard and Overlay variants only. Required if Link Text is used.</td>
-    </tr>
   </tbody>
 </table>
 
-## Embedded Components
-
-### [Component] UMD Lib Emphasized Link
-
-The UMD Lib Emphasized Link is used to add the link information in the Card. It follows all constraints and styles defined in the UMD Lib Emphasized Link.
