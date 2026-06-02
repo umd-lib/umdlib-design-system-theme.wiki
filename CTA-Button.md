@@ -20,7 +20,14 @@ The Call-to-Action (CTA) Button is a primary interface element designed to promp
 
 ## Implementation
 
-Apply the `umd-lib` class to any `<button>` element to style it as a CTA Button.
+The button is a ready-made base class in `css/base.css` — you do not compose it from utility classes, and there is no button component. Apply the classes to a `<button>` element:
+
+| Classes | Result |
+| --- | --- |
+| `class="umd-lib button"` | **Primary** — white text on Maryland red, with hover and `[disabled]` states |
+| `class="umd-lib button secondary"` | **Secondary** — outlined variant, with `[disabled]` states |
+
+This is the one place the design system ships a finished, self-contained class instead of composable utilities. For developers, see [[Design Tokens and Utility Classes]] and [[Building a Component]].
 
 ## Component Relationships
 

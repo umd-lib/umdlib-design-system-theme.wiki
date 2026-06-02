@@ -38,6 +38,7 @@ Components are the individual UI elements used to build pages in the UMD Librari
 - [[Accordion]] — Collapsible content sections
 - [[Tab]] — Tabbed content panels
 - [[Table]] — Structured data table
+- [[Component Layout]] — Arrange components in a 1–4 column grid
 
 ### Media
 
@@ -45,7 +46,7 @@ Components are the individual UI elements used to build pages in the UMD Librari
 
 ### Navigation
 
-- [[Navigation]] — Primary site navigation with main, utility, and search slots
+- [[Navigation]] — Primary site navigation with main and utility menus plus built-in search
 - [[Side Navigation]] — Sidebar menu for section navigation
 - [[Breadcrumb]] — Auto-generated navigation trail
 

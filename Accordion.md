@@ -4,53 +4,11 @@ The accordion component allows content editors to organize content into collapsi
 
 ## Component Structure
 
-The accordion is made up of two components: the **Accordion** (parent container) and the **Accordion Child** (individual items). One or more Accordion Child components are placed inside the Accordion's slot.
+Each collapsible section is a single **UMD Lib Accordion** component. Place one or more Accordion components directly in your content, one after another, to form an accordion group.
 
-### Accordion (Parent)
+> **Deprecated:** An older **Accordions** parent-wrapper component still exists for backward compatibility but is deprecated — do not use it for new content. Place individual Accordion components directly instead.
 
-#### Props
-
-<table>
-  <thead>
-    <tr>
-      <th>Field</th>
-      <th>Data Type</th>
-      <th>Requirement</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Component ID</td>
-      <td>String</td>
-      <td>Optional</td>
-      <td>An ID for the component, useful for in-page anchor linking.</td>
-    </tr>
-  </tbody>
-</table>
-
-#### Slots
-
-<table>
-  <thead>
-    <tr>
-      <th>Field</th>
-      <th>Data Type</th>
-      <th>Requirement</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Accordion Child</td>
-      <td>UMD Lib Accordion Child component(s)</td>
-      <td>Required</td>
-      <td>Place one or more Accordion Child components here.</td>
-    </tr>
-  </tbody>
-</table>
-
-### Accordion Child
+### Accordion
 
 #### Props
 
@@ -78,6 +36,13 @@ The accordion is made up of two components: the **Accordion** (parent container)
       <td>Optional</td>
       <td>If enabled, the accordion item is expanded when the page loads.</td>
       <td>Only one item should be set to default open per accordion group.</td>
+    </tr>
+    <tr>
+      <td>Component ID</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>An ID for the component, useful for in-page anchor linking.</td>
+      <td></td>
     </tr>
   </tbody>
 </table>

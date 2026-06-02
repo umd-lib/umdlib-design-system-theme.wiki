@@ -3,8 +3,11 @@
 [[Getting Started]]
 
 [[Foundations]]
- * [[Z‐Index]]
+ * [[Design Tokens]]
+ * [[Color]]
  * [[Typography]]
+ * [[Spacing]]
+ * [[Z‐Index]]
  * [[Icon]]
  * [[Link]]
 
@@ -44,3 +47,7 @@
  * [[Base Layout (Drupal Block Layout)]]
  * [[Content Area Layout (Layout Builder)]]
  * [[UMD Libraries Layout]]
+
+[[For Developers]]
+ * [[Design Tokens and Utility Classes]]
+ * [[Building a Component]]

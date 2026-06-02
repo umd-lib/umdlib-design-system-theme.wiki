@@ -30,3 +30,7 @@ Therefore, there are two main parts in this design system wiki:
 
 - **Components**: These are the individual UI elements that can be used to build pages. They are designed to be reusable and customizable, allowing for consistent design across different parts of the website.
 - **Layout**: This provides the structure and arrangement of components on a page. It allows for flexible and responsive design, ensuring that the content is presented in an organized and user-friendly manner.
+
+## For Developers
+
+Building or extending the theme? The [[For Developers]] section explains how the design system works under the hood — the [[Design Tokens]] in `base.css`, the `c-*`/`t-*`/`s-*` [[Design Tokens and Utility Classes|utility classes]], and a fast recipe for [[Building a Component]] from scratch so it matches the system automatically.

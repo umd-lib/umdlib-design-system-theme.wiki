@@ -54,6 +54,13 @@ This variant provides a simple card with an icon of the user's choice. It is use
       <td>Only applies to the Icon variant. Refer to the <a href="https://lucide.dev/icons/">Lucide icons documentation</a> for available icon names.</td>
     </tr>
     <tr>
+      <td>Card URL Optional</td>
+      <td>Boolean</td>
+      <td>Optional</td>
+      <td>Set to true to allow the card to render without a Card URL.</td>
+      <td>By default, Card URL is required for all variants. Enable this to make it optional.</td>
+    </tr>
+    <tr>
       <td>Component ID</td>
       <td>String</td>
       <td>Optional</td>
@@ -109,7 +116,7 @@ This variant provides a simple card with an icon of the user's choice. It is use
       <td>String</td>
       <td>Required</td>
       <td>The main link used for the card title.</td>
-      <td></td>
+      <td>Required unless the <strong>Card URL Optional</strong> prop is enabled.</td>
     </tr>
     <tr>
       <td>Date</td>
