@@ -1,4 +1,4 @@
-This page is the reference for **Layer 2** — the semantic utility classes you apply in component Twig to express design intent. There are four namespaces: `c-*` (color), `t-*` (typography), `s-*` (spacing), and `ani-*`/`i-*` (animation and icons). Each one resolves to a Layer 1 [[Design Tokens|design token]] via `var()`, so you never write a raw value.
+This page is the reference for **Layer 2** — the semantic utility classes you apply in component Twig to express design intent. There are four namespaces: `c-*` (color), `t-*` (typography), `s-*` (spacing), and `ani-*`/`i-*` (animation and icons). Each one resolves to a Layer 1 [[Design Tokens]] via `var()`, so you never write a raw value.
 
 For how to combine these when building a component, see [[Building a Component]].
 
