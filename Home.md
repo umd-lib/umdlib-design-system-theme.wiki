@@ -33,4 +33,4 @@ Therefore, there are two main parts in this design system wiki:
 
 ## For Developers
 
-Building or extending the theme? The [[For Developers]] section explains how the design system works under the hood — the [[Design Tokens]] in `base.css`, the `c-*`/`t-*`/`s-*` [[Design Tokens and Utility Classes|utility classes]], and a fast recipe for [[Building a Component]] from scratch so it matches the system automatically.
+Building or extending the theme? The [[For Developers]] section explains how the design system works under the hood — the [[Design Tokens]] in `base.css`, the `c-*`/`t-*`/`s-*` [[Design Tokens and Utility Classes]], and a fast recipe for [[Building a Component]] from scratch so it matches the system automatically.
