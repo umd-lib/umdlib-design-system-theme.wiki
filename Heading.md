@@ -65,6 +65,13 @@ Minor section heading. Use beneath an H3 for further subdivision.
       <td>Defaults to true. Uncheck if the heading is the first item in the content area or appears directly below a breadcrumb.</td>
     </tr>
     <tr>
+      <td>Screen Reader Only</td>
+      <td>Boolean</td>
+      <td>Optional</td>
+      <td>Whether this heading is only for screen readers. This will visually hide the heading but it will still be read by screen readers.</td>
+      <td>Defaults to false. Only check this option when needed.</td>
+    </tr>
+    <tr>
       <td>Component ID</td>
       <td>String</td>
       <td>Optional</td>
