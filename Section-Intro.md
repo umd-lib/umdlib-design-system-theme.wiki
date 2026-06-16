@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=287-2&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The section intro component is used to introduce a content section with a heading and an optional link. It is typically placed before a group of related components (such as a row of cards or a list) to provide context and a "see all" style link.
