@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=135-385&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The person component is used to display information about an individual, such as a staff member or faculty. It supports three display variants suited for different contexts: a full biographical profile, a compact list entry, or a card.
