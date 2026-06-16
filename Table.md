@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=117-2&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The table component provides a structured way to display tabular data. It is built using three nested components — **Table**, **Table Row**, and **Table Cell** — which map to the standard HTML `<table>`, `<tr>`, and `<td>`/`<th>` elements.
