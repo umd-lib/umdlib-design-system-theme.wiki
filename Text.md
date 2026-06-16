@@ -1,6 +1,6 @@
 ## Design File
 
-[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=289-317&t=PoONrzV1Xrmo68h5-1)
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=289-317&t=A92PdAcQLBUZdrus-1)
 
 ## Introduction
 
