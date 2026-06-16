@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=112-719&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The list component is used to display a collection of items in a vertical list format. It is well-suited for news listings, blog posts, or other content where items are displayed one after another with an image, date, and brief description.
