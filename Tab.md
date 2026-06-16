@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=128-44&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The tab component organizes content into multiple panels, with only one panel visible at a time. It is useful for presenting grouped content where switching between views is more appropriate than scrolling.
