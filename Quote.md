@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=118-2&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The quote component is used to highlight a notable quotation. It supports two display variants and can be styled in either a light or dark theme.
