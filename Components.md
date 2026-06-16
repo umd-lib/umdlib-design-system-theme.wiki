@@ -20,6 +20,7 @@ Components are the individual UI elements used to build pages in the UMD Librari
 ### Display
 
 - [[Card]] — Standard, Overlay, or Icon card
+- [[Info Card]] — Flexible informational card (admin use) — multi-line body and multiple links
 - [[List]] — Vertical content listing with image and date
 - [[Event]] — Single event display with date, time, and location
 - [[Person]] — Staff or faculty profile in Bio, List, or Card format
@@ -28,6 +29,7 @@ Components are the individual UI elements used to build pages in the UMD Librari
 ### Full-Width & Hero
 
 - [[Hero]] — Minimal or Overlay page hero
+- [[Hero Search]] — Homepage search gateway (UMD Discover / Search All)
 
 ### Alerts & Notifications
 

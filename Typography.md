@@ -46,7 +46,7 @@ Heading styles are applied through the [[Heading]] component, not directly throu
 | H3 | `<h3>` | Sub-section heading |
 | H4 | `<h4>` | Minor section heading |
 
-_Note: Heading levels H5 and H6 are available as the `heading_level` prop on components that support it (e.g., Card, Accordion Child) but are not standalone variants of the Heading component._
+_Note: Heading levels H5 and H6 are available as the `heading_level` prop on components that support it (e.g., Card, Accordion) but are not standalone variants of the Heading component._
 
 ## Body Text
 

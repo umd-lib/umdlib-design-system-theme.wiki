@@ -25,67 +25,89 @@ This variant is useful for highlighting important content. It is recommended for
 ### Props
 
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Data Type</td>
-    <td>Requirement</td>
-    <td>Description</td>
-    <td>Note</td>
-  </tr>
-  <tr>
-    <td>Theme</td>
-    <td>String</td>
-    <td>Required</td>
-    <td>Light or dark theme selection for the hero component</td>
-    <td>Defaults to light</td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Variant</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The display variant of the component.</td>
+      <td>Options: minimal, overlay. Defaults to minimal.</td>
+    </tr>
+    <tr>
+      <td>Theme</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>Light or dark theme selection for the hero component.</td>
+      <td>Enter "light" or "dark". Defaults to light when not set.</td>
+    </tr>
+  </tbody>
 </table>
 
 ### Slots
 
 <table>
+  <thead>
     <tr>
-        <td>Field</td>
-        <td>Data Type</td>
-        <td>Requirement</td>
-        <td>Description</td>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+      <th>Note</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Eyebrow</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>A short category or description displayed above the title.</td>
+      <td>Recommended to limit to 30 characters.</td>
     </tr>
     <tr>
-        <td>Eyebrow</td>
-        <td>String</td>
-        <td>Optional</td>
-        <td>The eyebrow text can be used to provide a category or short description. It is recommended to limit to 30 characters.</td>
+      <td>Hero Title</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The main title of the hero.</td>
+      <td>Recommended to limit to 100 characters for optimal display.</td>
     </tr>
     <tr>
-        <td>Hero Title</td>
-        <td>String</td>
-        <td>Required</td>
-        <td>It is recommended to limit to 100 characters for optimal display.</td>
+      <td>Hero Image</td>
+      <td>Media Image URL</td>
+      <td>Optional</td>
+      <td>An image displayed alongside the content.</td>
+      <td>Defaults to a 16:9 aspect ratio and uses object-fit: cover for proper display.</td>
     </tr>
     <tr>
-        <td>Hero Image</td>
-        <td>Media Image URL</td>
-        <td>Optional</td>
-        <td>It defaults to a 16:9 aspect ratio and uses object-fit: cover for proper display</td>
+      <td>Hero Image Alt Text</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>Alt text for the hero image.</td>
+      <td>Required if Hero Image is used.</td>
     </tr>
     <tr>
-        <td>Hero Image Alt Text</td>
-        <td>String</td>
-        <td>Conditional</td>
-        <td> </td>
+      <td>Hero Image Caption</td>
+      <td>WYSIWYG</td>
+      <td>Optional</td>
+      <td>A caption displayed with the hero image.</td>
+      <td>Use the text format: Basic HTML.</td>
     </tr>
     <tr>
-        <td>Hero Image Caption</td>
-        <td>WYSIWYG</td>
-        <td>Optional</td>
-        <td>The WYSIWYG editor is used for the hero image caption field. Using text format: Basic HTML.</td>
+      <td>Description</td>
+      <td>WYSIWYG</td>
+      <td>Optional</td>
+      <td>Supporting copy displayed below the hero title.</td>
+      <td>Use the text format: Basic HTML.</td>
     </tr>
-    <tr>
-        <td>Description</td>
-        <td>WYSIWYG</td>
-        <td>Optional</td>
-        <td>The WYSIWYG editor is used for the description field.</td>
-    </tr>
+  </tbody>
 </table>
 
 ## Specifications

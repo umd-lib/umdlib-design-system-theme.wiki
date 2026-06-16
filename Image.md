@@ -49,6 +49,13 @@ Aspect ratio auto
   </thead>
   <tbody>
     <tr>
+      <td>Image Ratio</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The aspect ratio of the image.</td>
+      <td>Options: Freeform, 16/9, 3/2, 4/3, 1/1. Defaults to Freeform.</td>
+    </tr>
+    <tr>
       <td>Orientation</td>
       <td>String</td>
       <td>Optional</td>

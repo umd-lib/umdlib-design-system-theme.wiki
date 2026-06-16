@@ -38,6 +38,13 @@ This variant provides link functionality for linking to a specific page, as well
   </thead>
   <tbody>
     <tr>
+      <td>Variant</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The display variant of the component.</td>
+      <td>Options: in_page, site_wide. Defaults to in_page.</td>
+    </tr>
+    <tr>
       <td>Heading Level</td>
       <td>String</td>
       <td>Optional</td>

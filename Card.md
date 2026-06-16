@@ -40,6 +40,13 @@ This variant provides a simple card with an icon of the user's choice. It is use
   </thead>
   <tbody>
     <tr>
+      <td>Variant</td>
+      <td>String</td>
+      <td>Required</td>
+      <td>The display variant of the component.</td>
+      <td>Options: standard, overlay, icon. Defaults to standard.</td>
+    </tr>
+    <tr>
       <td>Heading Level</td>
       <td>String</td>
       <td>Required</td>

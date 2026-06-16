@@ -15,20 +15,24 @@ _Note: **Image**, **Quote**, and **Heading** should not be placed inside this te
 ### Slots
 
 <table>
-  <tr>
-    <td>Field</td>
-    <td>Type</td>
-    <td>Requirement</td>
-    <td>Description</td>
-  </tr>
-  <tr>
-    <td>Body Text</td>
-    <td>WYSIWYG</td>
-    <td>Required</td>
-    <td>
-      This is the main text content of the component. The WYSIWYG editor is used
-      for the body text field, allowing for rich text formatting. Use the text
-      format: Basic HTML.
-    </td>
-  </tr>
+  <thead>
+    <tr>
+      <th>Field</th>
+      <th>Data Type</th>
+      <th>Requirement</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Body Text</td>
+      <td>WYSIWYG</td>
+      <td>Required</td>
+      <td>
+        This is the main text content of the component. The WYSIWYG editor is used
+        for the body text field, allowing for rich text formatting. Use the text
+        format: Basic HTML.
+      </td>
+    </tr>
+  </tbody>
 </table>

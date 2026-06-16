@@ -21,12 +21,14 @@
  * [[Emphasized Link]]
 
  * [[Card]]
+ * [[Info Card]]
  * [[List]]
  * [[Event]]
  * [[Person]]
  * [[Section Intro]]
 
  * [[Hero]]
+ * [[Hero Search]]
  * [[Alert]]
 
  * [[Accordion]]

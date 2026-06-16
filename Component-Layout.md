@@ -27,6 +27,13 @@ This is different from the Layout Builder _section_ options (such as the UMD Lib
       <td>Options: 1, 2, 3, 4.</td>
     </tr>
     <tr>
+      <td>Homepage News</td>
+      <td>Boolean</td>
+      <td>Optional</td>
+      <td>Marks this layout as the homepage news section, which applies a specialized arrangement for that context.</td>
+      <td>Defaults to false. Leave unchecked for standard column layouts.</td>
+    </tr>
+    <tr>
       <td>Component ID</td>
       <td>String</td>
       <td>Optional</td>

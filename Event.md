@@ -29,6 +29,13 @@ The event component is used to display information about a single event, includi
       <td>Options: h2–h6. Defaults to h2. Choose based on the heading hierarchy of the page.</td>
     </tr>
     <tr>
+      <td>Homepage Events</td>
+      <td>Boolean</td>
+      <td>Optional</td>
+      <td>Marks this event as part of the homepage events section, which adjusts its layout and styling for that context.</td>
+      <td>Defaults to false. Leave unchecked for standard in-content event displays.</td>
+    </tr>
+    <tr>
       <td>Component ID</td>
       <td>String</td>
       <td>Optional</td>

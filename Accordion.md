@@ -94,4 +94,4 @@ Each collapsible section is a single **UMD Lib Accordion** component. Place one 
 
 ### [Component] UMD Lib Emphasized Link
 
-If a Link Text and Link URL are provided, the Accordion Child renders an Emphasized Link at the bottom of its content area.
+If a Link Text and Link URL are provided, the Accordion renders an Emphasized Link at the bottom of its content area.
