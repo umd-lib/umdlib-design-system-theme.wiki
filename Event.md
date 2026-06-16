@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=114-1046&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The event component is used to display information about a single event, including its title, date, time, location, and an optional image. It is designed for use in event listings or as a standalone event summary.
