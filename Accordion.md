@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=110-378&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The accordion component allows content editors to organize content into collapsible sections. It is useful for presenting large amounts of related content in a compact, scannable format, allowing users to expand only the sections they are interested in.
