@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=86-513&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The footer component displays the site-wide footer, including the institution's contact information, navigation menus, legal links, and social media links. It should be placed in the Footer region via Drupal Block Layout.
