@@ -1,3 +1,7 @@
+## Design File
+
+[Figma link](https://www.figma.com/design/SE3TBfjjirxES6H9g2EyvS/UMD-Libraries-Design-System?node-id=285-2&t=A92PdAcQLBUZdrus-1)
+
 ## Introduction
 
 The chat widget component embeds a live chat interface into the page. By default, it loads the UMD Libraries' standard chat widget. A custom URL can be provided to use an alternative chat service.
