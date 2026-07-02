@@ -8,7 +8,7 @@ This is the custom alert component for the Libraries. It updates the typography,
 
 ## Component Structure
 
-The alert component consists of a title, an optional description, and an optional emphasized link. It is designed to provide important information or announcements to users in a clear and visually appealing manner.
+The alert component consists of a title, an optional description, an optional emphasized link, and — on the Site-Wide variant — an optional image. It is designed to provide important information or announcements to users in a clear and visually appealing manner.
 
 ### Variants
 
@@ -21,7 +21,7 @@ This is the **default variant** of the alert component. It is designed for use a
 #### 2. Site-Wide Alert
 
 This variant is used for site-wide announcements or alerts that need to be displayed prominently across multiple pages. It is typically placed at the top of the page, above the hero section and below the navigation, to ensure visibility.
-This variant provides link functionality for linking to a specific page, as well as a button to close the alert.
+This variant provides link functionality for linking to a specific page, as well as a button to close the alert. It can optionally include an image, and supports a customization class for alternate styling (for example, an `information` style with a neutral gray background). Once dismissed, the alert stays hidden for 24 hours via a cookie.
 
 
 ### Props
@@ -101,6 +101,27 @@ This variant provides link functionality for linking to a specific page, as well
       <td>Conditional</td>
       <td>URL for the emphasized link.</td>
       <td>Required if Link Text is used.</td>
+    </tr>
+    <tr>
+      <td>Alert Image</td>
+      <td>Media Image URL</td>
+      <td>Optional</td>
+      <td>An image displayed alongside the alert content.</td>
+      <td>Site-Wide variant only. Rendered at a 3:2 aspect ratio using object-fit: cover.</td>
+    </tr>
+    <tr>
+      <td>Alert Image Alt Text</td>
+      <td>String</td>
+      <td>Conditional</td>
+      <td>Alt text for the alert image.</td>
+      <td>Required if Alert Image is used. Site-Wide variant only.</td>
+    </tr>
+    <tr>
+      <td>Site-Wide Alert Customization Class</td>
+      <td>String</td>
+      <td>Optional</td>
+      <td>A custom CSS class added to the alert for alternate styling.</td>
+      <td>Site-Wide variant only. For example, <code>information</code> renders a neutral gray background in place of the default Maryland yellow.</td>
     </tr>
   </tbody>
 </table>

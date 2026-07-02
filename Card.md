@@ -54,11 +54,11 @@ This variant provides a simple card with an icon of the user's choice. It is use
       <td>Options: h2–h6. Defaults to h3. Choose based on the heading hierarchy of the page.</td>
     </tr>
     <tr>
-      <td>Icon Name</td>
+      <td>Icon Name <em>(Deprecated)</em></td>
       <td>String</td>
-      <td>Conditional</td>
+      <td>Deprecated</td>
       <td>The name of the icon to display in the card.</td>
-      <td>Only applies to the Icon variant. Refer to the <a href="https://lucide.dev/icons/">Lucide icons documentation</a> for available icon names.</td>
+      <td><strong>Deprecated.</strong> Use the <strong>Icon Name</strong> slot (<code>icon_slot</code>) instead. Only applies to the Icon variant.</td>
     </tr>
     <tr>
       <td>Card URL Optional</td>
@@ -138,6 +138,13 @@ This variant provides a simple card with an icon of the user's choice. It is use
       <td>Optional</td>
       <td>A brief description of the card content.</td>
       <td>Use plain text format. Avoid adding links or complex formatting. Not available on the Icon variant.</td>
+    </tr>
+    <tr>
+      <td>Icon Name</td>
+      <td>String (Lucide icon name)</td>
+      <td>Optional</td>
+      <td>The name of the icon to display in the card.</td>
+      <td>Icon variant only. Defaults to <code>info</code> if not set. Refer to the <a href="https://lucide.dev/icons/">Lucide icons documentation</a> for available icon names. Replaces the deprecated <strong>Icon Name</strong> prop.</td>
     </tr>
   </tbody>
 </table>
